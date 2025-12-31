@@ -1,1 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premios Innovación Digital 2025</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Objeto en movimiento (estrella flotante) -->
+    <div id="movingObject" class="moving-star">⭐</div>
 
+    <header>
+        <div class="container">
+            <h1>Premios Innovación Digital</h1>
+            <p class="subtitle">Reconociendo la excelencia tecnológica del futuro</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#categorias">Categorías</a></li>
+                <li><a href="#participar">Participar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="hero" class="hero-section">
+            <img src="images/hero-banner.jpg" alt="Banner de los Premios Innovación Digital 2025" class="hero-image">
+            <div class="hero-content">
+                <h2>Convocatoria 2025</h2>
+                <p class="dynamic-text" id="dynamicText">Inscripciones abiertas hasta el 30 de junio</p>
+                <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" title="Ver proyectos ganadores anteriores en GitHub" class="cta-button">Ver proyectos anteriores</a>
+            </div>
+        </section>
+
+        <section id="personalizar" class="personalize-section">
+            <h2>Personaliza tu mensaje</h2>
+            <div class="input-container">
+                <label for="userInput">Escribe tu mensaje inspirador:</label>
+                <input type="text" id="userInput" placeholder="Ej: La innovación cambia el mundo">
+                <button onclick="updateText()">Actualizar mensaje</button>
+            </div>
+        </section>
+
+        <section id="categorias" class="categories-section">
+            <h2>Categorías de los Premios</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="images/category1.jpg" alt="Categoría Inteligencia Artificial" class="category-image clickable-image" onclick="switchImage(this)">
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Proyectos que aprovechan IA y machine learning para resolver problemas reales.</p>
+                </div>
+                <div class="category-card">
+                    <img src="images/category2.jpg" alt="Categoría Sostenibilidad Digital" class="category-image clickable-image" onclick="switchImage(this)">
+                    <h3>Sostenibilidad Digital</h3>
+                    <p>Soluciones tecnológicas que contribuyen a un futuro más sostenible.</p>
+                </div>
+                <div class="category-card">
+                    <img src="images/additional-image.jpg" alt="Innovación Social" class="category-image">
+                    <h3>Innovación Social</h3>
+                    <p>Tecnología que mejora la vida de las comunidades y reduce desigualdades.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="info-section">
+            <h2>Sobre los Premios</h2>
+            <p>Los Premios Innovación Digital reconocen a los proyectos y empresas que están transformando el mundo a través de la tecnología. Cada año, evaluamos cientos de propuestas que demuestran creatividad, impacto social y excelencia técnica.</p>
+            <p>Nuestro jurado está compuesto por expertos de la industria, académicos reconocidos y líderes empresariales comprometidos con la innovación responsable.</p>
+        </section>
+
+        <section id="participar" class="participate-section">
+            <h2>¿Cómo Participar?</h2>
+            <ol class="steps-list">
+                <li>Registra tu proyecto en nuestra plataforma</li>
+                <li>Completa el formulario de candidatura</li>
+                <li>Envía tu presentación antes del 30 de junio</li>
+                <li>Nuestro jurado evaluará todas las propuestas</li>
+                <li>Los ganadores se anunciarán en octubre 2025</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Premios Innovación Digital. Todos los derechos reservados.</p>
+            <p class="license-info">Contenido bajo licencia <a href="LICENSE" target="_blank" title="Ver licencia Creative Commons">Creative Commons BY-SA 4.0</a></p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
