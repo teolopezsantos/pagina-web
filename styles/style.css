@@ -1,0 +1,419 @@
+/* Fuente distintiva: Playfair Display para títulos e Inter para texto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header con estética elegante */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.3em;
+    font-weight: 300;
+    opacity: 0.95;
+    font-style: italic;
+}
+
+/* Navegación elegante */
+nav {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 20px 30px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    background-color: #1e3c72;
+    color: white;
+}
+
+/* Hero section */
+.hero-section {
+    position: relative;
+    margin: 40px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.hero-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #1e3c72;
+    margin-bottom: 20px;
+}
+
+.dynamic-text {
+    font-size: 1.2em;
+    color: #666;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f0f4f8;
+    border-left: 4px solid #1e3c72;
+    transition: all 0.3s ease;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(30, 60, 114, 0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(30, 60, 114, 0.4);
+}
+
+/* Sección de personalización */
+.personalize-section {
+    background: white;
+    padding: 40px;
+    margin: 40px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.personalize-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    color: #1e3c72;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.input-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.input-container label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 15px;
+    font-size: 1em;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.input-container input:focus {
+    outline: none;
+    border-color: #1e3c72;
+}
+
+.input-container button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.input-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(30, 60, 114, 0.3);
+}
+
+/* Categorías grid */
+.categories-section {
+    margin: 60px 0;
+}
+
+.categories-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #1e3c72;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.category-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.category-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.clickable-image {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.clickable-image:hover {
+    transform: scale(1.05);
+}
+
+.category-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    color: #1e3c72;
+    padding: 20px 20px 10px;
+}
+
+.category-card p {
+    padding: 0 20px 20px;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Sección de información */
+.info-section {
+    background: white;
+    padding: 50px 40px;
+    margin: 40px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.info-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    color: #1e3c72;
+    margin-bottom: 30px;
+}
+
+.info-section p {
+    font-size: 1.1em;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Sección de participación */
+.participate-section {
+    background: linear-gradient(135deg, #f0f4f8 0%, #e8eef3 100%);
+    padding: 50px 40px;
+    margin: 40px 0;
+    border-radius: 8px;
+    border: 2px solid #1e3c72;
+}
+
+.participate-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    color: #1e3c72;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.steps-list {
+    max-width: 700px;
+    margin: 0 auto;
+    counter-reset: step-counter;
+    list-style: none;
+}
+
+.steps-list li {
+    position: relative;
+    padding: 20px 20px 20px 70px;
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    counter-increment: step-counter;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.steps-list li::before {
+    content: counter(step-counter);
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Objeto en movimiento */
+.moving-star {
+    position: fixed;
+    font-size: 40px;
+    z-index: 1000;
+    pointer-events: none;
+    animation: float 8s ease-in-out infinite;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+@keyframes float {
+    0%, 100% {
+        top: 10%;
+        left: 5%;
+        transform: rotate(0deg);
+    }
+    25% {
+        top: 20%;
+        left: 85%;
+        transform: rotate(90deg);
+    }
+    50% {
+        top: 70%;
+        left: 90%;
+        transform: rotate(180deg);
+    }
+    75% {
+        top: 80%;
+        left: 10%;
+        transform: rotate(270deg);
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+.license-info a {
+    color: #a8c5e8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.license-info a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.2em;
+    }
+    
+    nav ul {
+        flex-direction: column;
+    }
+    
+    nav a {
+        padding: 15px;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .steps-list li {
+        padding-left: 60px;
+        font-size: 1em;
+    }
+}
